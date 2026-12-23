@@ -13,8 +13,8 @@ A minimal blog built with Flask and PostgreSQL and run with Docker Compose. It d
 Requires Docker with Docker Compose.
 
 ```bash
-git clone https://github.com/Ahmet-Onder-Onlu/DockerBlog.git
-cd DockerBlog
+git clone https://github.com/Ahmet-Onder-Onlu/docker-flask-blog.git
+cd docker-flask-blog
 docker compose up -d --build
 ```
 
